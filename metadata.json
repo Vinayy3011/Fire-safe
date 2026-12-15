@@ -1,0 +1,8 @@
+{
+  "name": "FireSafe — Automatic Fire Detection & Alarm Simulation",
+  "description": "Interactive real-time fire detection, smoke and temperature telemetry, and automatic mobile alert simulation by VSV Company.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
